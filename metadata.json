@@ -1,0 +1,6 @@
+{
+  "name": "EnvStudies Guide",
+  "description": "Important questions, detailed answers, Indian case studies, and revision quiz for Chapters 1 to 6 of the UGC Environmental Studies textbook by Erach Bharucha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
